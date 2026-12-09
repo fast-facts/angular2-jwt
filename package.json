@@ -28,7 +28,7 @@
     "@angular/language-service": "^22.3.2",
     "@types/node": "^26.6.7",
     "angular-eslint": "22.8.0",
-    "eslint-config-final": "^1.11.14",
+    "eslint-config-final": "^1.11.16",
     "jsdom": "^31.0.1",
     "ng-packagr": "^22.0.0",
     "typescript": "^6.0.3",
